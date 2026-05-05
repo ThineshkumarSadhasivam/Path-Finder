@@ -12,7 +12,7 @@ const app = express();
 app.use(express.json());
 
 app.use(cors({
-    origin: "https://os-project-bankers-algorithm.vercel.app",
+    origin: "https://path-finder-liart-psi.vercel.app/",
     credentials: true
 }));
 
